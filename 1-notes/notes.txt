@@ -1,0 +1,23 @@
+export and import
+default export
+named export
+
+real dom vs virtual dom->
+-> thr real dom is the actual dom maintained by the browser
+and directly represents the webpage.
+->virtual dom is an in memory javascript
+representsation of ui maintained by react.
+
+reconciliation -> the process react
+-uses to figure out what changed in ui and what updateds need to 
+be applied in real dom.
+
+re-rendering -> means react executes a component again
+to calculate what the ui should look like now.
+
+
+JSX -> javascript + HTML
+
+eslint.config.js-> used to configure ESlint a tool 
+that checks js/react code for problems and bad practices.
+
