@@ -1,0 +1,59 @@
+{
+  "name": "autodoc-companion",
+  "displayName": "AutoDoc Companion (Live Learning)",
+  "description": "Automatically creates a parallel file.readme.md explaining the code topics you are typing in real time.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Education",
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "autodoc.generateNow",
+        "title": "AutoDoc: Generate Study Readme for Current File"
+      },
+      {
+        "command": "autodoc.toggleAutoGenerate",
+        "title": "AutoDoc: Toggle Automatic Generation"
+      }
+    ],
+    "configuration": {
+      "title": "AutoDoc Companion",
+      "properties": {
+        "autodoc.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable automatic documentation generation while typing."
+        },
+        "autodoc.debounceDelayMs": {
+          "type": "number",
+          "default": 2500,
+          "description": "Time in milliseconds to wait after typing stops before generating documentation."
+        },
+        "autodoc.triggerOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Immediately regenerate documentation when saving the file."
+        },
+        "autodoc.openSideBySide": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically open the generated readme side-by-side in preview mode."
+        },
+        "autodoc.geminiApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Optional: Gemini API key for deep AI-generated explanations."
+        }
+      }
+    }
+  }
+}
