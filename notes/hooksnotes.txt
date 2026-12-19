@@ -1,0 +1,117 @@
+react hooks -> special built in fn that allows fn components to allow react features suc as state management 
+lifecycle related functionality context and performancec optiimization.
+
+it provide the mechanism to mange state and trigger re-renderes
+
+types of hooks
+use state -> mamage components state
+
+use effect -> synchronize with external sysytems
+
+useContext -> access shared context data
+
+useCallback cache a function definition
+
+useMemo -> cache a calculated value
+
+use ref -> store a mutable refernce
+
+custom hooks -> reuse statefull logic
+
+
+
+use state->  a react hoook used toadd and manage state in fucntional components
+
+state is data that can change over time and affects what a component displays
+
+it returns and array -> containig [current state value, fucntion to update that state];
+
+changing the variable doesnt trigger a react-re renderes
+
+use state can stroe numbers steinfs arrays object and booleans
+
+state updates triggers -re-rendrting
+
+
+use effect hooks
+-> it is a react hook that allows fucntional component to synchronizewith external sysytems
+-> fetching data from api
+-> setting timers
+-> adding event listners
+->working with subs
+->synchronizing with browser api
+
+
+imagine i want to fetch user data from an api when a component loads
+
+side effect -> fetching data from an api wen a component loads is to perform an operation outside reacr-renderign process
+
+
+
+use effect(() =>{
+    //side effect logic
+
+    return () => {
+        //cleanup logic
+    }
+}, [dependencies]);
+
+
+Effect Functions.
+Optional cleanup 
+optional cleanup function
+dependency array
+
+
+
+side effects -:> a side effect is an operation performed by a component that interacts with something outside its rendering process.
+
+
+why should nt we perform side effects directly dusring rendering
+
+
+rendering should remain oure and predecitable.
+side effects durin rendering can repeatedly and cuase un intended behaviout
+
+
+dependency array tells react when an effect needs to run again
+
+
+effect cleanup is a function returned from useEffect that is used to remove or stop resorce created ny an effect.
+
+use context ->it is a hook used to access cales from a context without manually passing props torugh every intermediate component
+
+app-> parent -> child -> profile
+
+context allows component to access sared values directly
+
+advantages -> avoid prop drilling
+-> makes shared data accesible to multiple componentshelps manage global application data
+reducess unnecessary prop passing
+
+
+useMemo hook
+use mmemo is a react hook that cacvhes the result of a calulation bw renderes untill its  dependencies change
+
+
+useCallback hook
+
+use callback is areact hook that caches a fucntion definition bw reneders
+untill its dependeinceis change
+
+
+custom hooks is a js fn whose name starts with use and that can call other react hooks
+
+it allows developers to reuse statefull logic accross multi[le component
+
+
+
+rules of hooks
+1. only call hooks at the top level
+
+2. dont call hooks inside loops
+
+3,dont call hooks inside the nested fucntion
+
+
+dd

@@ -1,0 +1,46 @@
+export and import
+default export
+named export
+
+real dom vs virtual dom->
+-> thr real dom is the actual dom maintained by the browser
+and directly represents the webpage.
+->virtual dom is an in memory javascript
+representsation of ui maintained by react.
+
+reconciliation -> the process react
+-uses to figure out what changed in ui and what updateds need to 
+be applied in real dom.
+
+re-rendering -> means react executes a component again
+to calculate what the ui should look like now.
+
+
+JSX -> javascript + HTML
+
+eslint.config.js-> used to configure ESlint a tool 
+that checks js/react code for problems and bad practices.
+
+
+virtual dom-> tree like structure can be tracked.
+create root -> behind the scene creates the dom like structure like virtual dom and compare main dom and real dom and changes only that part which got changed
+react- fibrre -> is to increase the stabilty and suitabilty  for areas like animations layout and gestures.-> 
+headline featrues is incremental rendering -> abilty to pause abort or reuse work as new update comes in
+
+reconcilliaton -> the algorithm reaxct uses to diff one tree with another to determine which parts need to be chageged
+the new tree is diffed with the previous tree to compute which operations are needed
+
+
+reconciliation vs rendering
+
+
+tailwind/css 
+
+
+hooks and states
+
+uses callback -> is a react hook that lets you cache a fucntion definies bw re-renderes
+usecallback(fn , dependencies);
+
+
+use effect is a react hook that lets you synchronize a component with the external system

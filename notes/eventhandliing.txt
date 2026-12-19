@@ -1,0 +1,21 @@
+what is event handling
+
+an action that appears in the browser
+
+react attaches behaviour through JSX
+
+click -> OnClick
+change -> onChange
+submit -> onSUbmit
+mouseover -> onMouseOver
+keydown
+
+whenever a react event occours react passes an event object to the event handler
+
+
+this object contains the informaation about the event
+
+event propogation in react
+
+
+synhtetic event -> react provies an event wrapper commanly called a syntehtic event
