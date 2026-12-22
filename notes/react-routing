@@ -1,0 +1,11 @@
+to install react-router-dom
+
+link, navlink 
+link we use inplace of a tag href is replaced -> to
+in a the whole page refreshes
+navlink -> additional things such as 
+
+< a href relaords the entrie page
+
+navlink can identify wether it points to the active router
+it gives callback to reacr and dynamic changes cssc classes
