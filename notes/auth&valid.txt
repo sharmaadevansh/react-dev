@@ -1,0 +1,8 @@
+controlled components -> is an input whose value is controlled nu react state
+useState is used
+updates through states
+
+
+unControlledInput -> Dom itself maintains the input value
+we generally use useRef() for accessing the value
+updates through Dom

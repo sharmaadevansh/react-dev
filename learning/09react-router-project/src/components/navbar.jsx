@@ -27,6 +27,12 @@ function Navbar() {
             <NavLink to="/dashboard" className={linkStyle}>
                 Dashboard
             </NavLink>
+            <NavLink to = "/Form" className={linkStyle}>
+                Form
+            </NavLink>
+            <NavLink to = "/Registration" className={linkStyle}>
+                Registration
+            </NavLink>
         </nav>
     );
 }
